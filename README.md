@@ -20,16 +20,14 @@ Pipeline de dados com Airflow para extrair, processar e salvar dados meteorológ
 - `logs/`: arquivos de log gerados em execução (não versionados)          
 
 ## ▶️ Como rodar
-# Subir o ambiente
-docker-compose up airflow-init
-docker-compose up
-
-
-1. Clone o repositório
-2. Instale as dependências: `pip install -r requirements.txt`
-3. Copie o DAG para a pasta `dags/` do seu ambiente Airflow
-4. Inicie o Airflow
-5. Configure a conexão `openweathermap` no Airflow com:
+1. Subir o ambiente
+   `docker-compose up airflow-init`
+   `docker-compose up`
+2. Clone o repositório
+3. Instale as dependências: `pip install -r requirements.txt`
+4. Copie o DAG para a pasta `dags/` do seu ambiente Airflow
+5. Inicie o Airflow
+6. Configure a conexão `openweathermap` no Airflow com:
    - **Conn ID**: `openweathermap`
    - **Type**: `HTTP`
    - **Host**: `https://api.openweathermap.org`
